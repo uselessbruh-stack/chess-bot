@@ -9,6 +9,8 @@
 
 A feature-rich Flask backend for chess, powered by the Stockfish engine and `python-chess`. Easily integrate with any frontend for a smart, interactive chess experience.
 
+![Chess Bot preview](./preview.png)
+
 ---
 
 ## ✨ Features
